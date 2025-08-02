@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Billing</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Billing</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="inventory.html">Inventory</a>
+      <a href="billing.html">Billing</a>
+      <a href="customers.html">Customers</a>
+      <a href="sales.html">Sales</a>
+      <a href="purchases.html">Purchases</a>
+    </nav>
+  </header>
+  <main>
+    <h2>Create Bill</h2>
+    <form id="billing-form">
+      <label>Customer Name: <input type="text" name="customerName" required></label><br><br>
+      <label>Item: <input type="text" name="item" required></label><br><br>
+      <label>Quantity: <input type="number" name="quantity" required></label><br><br>
+      <label>Price per Item: <input type="number" name="price" required></label><br><br>
+      <button type="submit">Generate Bill</button>
+    </form>
+    <div id="bill-output"></div>
+    <script src="script.js"></script>
+  </main>
+</body>
+</html>
